@@ -1,0 +1,60 @@
+#defaultButton{
+  border: 2px solid;
+  border-radius: 8px;
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+  text-decoration: none;
+}
+.loginInput{
+  border: 2px solid;
+  border-radius: 8px;
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+}
+#loginText{
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+}
+.message{
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+}
+#messageButton{
+  border: 2px solid;
+  border-radius: 8px;
+  bottom: 8px;
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+  position: fixed;
+  right: 8px;
+  text-decoration: none;
+}
+#messageText{
+  border: 2px solid;
+  border-radius: 8px;
+  bottom: 8px;
+  font-family: "Arial";
+  font-size: 16px;
+  font-style: italic;
+  position: fixed;
+  right: 48px;
+}
+#titleText{
+  font-family: "Comic Sans MS";
+  font-size: 36px;
+  font-style: italic;
+  font-weight: bold;
+}
+#topButton{
+  border: 2px solid;
+  border-radius: 8px;
+  font-family: "Arial";
+  font-size: 24px;
+  font-style: italic;
+  text-decoration: none;
+}
